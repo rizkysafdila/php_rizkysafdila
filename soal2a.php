@@ -4,6 +4,33 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SOAL A-2</title>
+
+  <style>
+    .custom-table {
+        margin-top: 1rem;
+        border-collapse: collapse;
+        width: 300px;
+        text-align: center;
+    }
+
+    .custom-table th, 
+    .custom-table td {
+        border: none;
+    }
+
+    .custom-table {
+        border: 1px solid black;
+    }
+
+    .custom-table th + th,
+    .custom-table td + td {
+        border-left: 1px solid black;
+    }
+
+    .custom-table th {
+        border-bottom: 1px solid black;
+    }
+  </style>
 </head>
 <body>
   <?php
@@ -33,7 +60,7 @@
       <button type="submit">Search</button>
   </form>
 
-  <table border="1" cellpadding="5">
+  <table class="custom-table">
       <tr><th border="none">Hobi</th><th>Jumlah Person</th></tr>
       <?php foreach ($results as $row): ?>
           <tr>
